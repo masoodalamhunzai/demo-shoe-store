@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop All Shoes | Complete 32-Style Footwear Catalog — SOLEVERSE</title>
+  <meta name="description" content="Browse the complete SOLEVERSE footwear collection. Filter by category, gender, US shoe size, color, brand, price range, rating, and availability." />
+  <link rel="canonical" href="https://soleverse.example/shop.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/icons/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shop All Footwear — SOLEVERSE" />
+  <meta property="og:description" content="Explore 32+ handcrafted sneakers, carbon runners, formal leather shoes, boots, and kids' styles." />
+  <meta property="og:url" content="https://soleverse.example/shop.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://soleverse.example/index.html" },
+        { "@type": "ListItem", "position": 2, "name": "Shop All Shoes", "item": "https://soleverse.example/shop.html" }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div id="site-header-root"></div>
+
+  <main id="main-content" data-page="shop">
+    <section class="page-hero-banner">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Shop All Shoes</span>
+        </nav>
+        <span class="eyebrow">2026 Full Archive</span>
+        <h1 id="shop-page-heading">Shop All Shoes</h1>
+        <p class="page-hero-desc" id="shop-page-desc">
+          Explore every silhouette across Men's, Women's, Unisex, and Kids' collections. Filter by size, colorway, brand, or performance tier.
+        </p>
+      </div>
+    </section>
+
+    <section class="container shop-layout">
+      <aside class="shop-sidebar" id="shop-filter-sidebar" aria-label="Product filters"></aside>
+
+      <div>
+        <div class="shop-toolbar">
+          <div class="shop-toolbar-left">
+            <button type="button" class="btn btn-outline btn-sm mobile-filter-trigger" id="mobile-filter-open">
+              Filters
+            </button>
+            <span class="shop-count" id="shop-product-count" aria-live="polite">Loading products...</span>
+          </div>
+          <div class="shop-sort-wrap">
+            <label for="shop-sort-select" class="form-label" style="margin:0;">Sort by</label>
+            <select id="shop-sort-select" class="shop-sort-select">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="bestselling">Best Selling</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="active-filters-bar" id="active-filters-bar"></div>
+        <div class="product-grid" id="shop-products-grid">
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script defer src="js/data/products.js"></script>
+  <script defer src="js/services/storage.js"></script>
+  <script defer src="js/services/cart.js"></script>
+  <script defer src="js/services/wishlist.js"></script>
+  <script defer src="js/services/search.js"></script>
+  <script defer src="js/components/notifications.js"></script>
+  <script defer src="js/components/header.js"></script>
+  <script defer src="js/components/footer.js"></script>
+  <script defer src="js/components/product-card.js"></script>
+  <script defer src="js/pages/shop.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

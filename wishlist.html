@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Wishlist | Saved Footwear Favorites — SOLEVERSE</title>
+  <meta name="description" content="Manage your saved SOLEVERSE footwear wishlist. Pick your preferred colorway and US shoe size to move favorites directly into your shopping cart." />
+  <link rel="canonical" href="https://soleverse.example/wishlist.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/icons/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saved Footwear Wishlist — SOLEVERSE" />
+  <meta property="og:url" content="https://soleverse.example/wishlist.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-root"></div>
+
+  <main id="main-content" data-page="wishlist">
+    <section class="page-hero-banner">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Wishlist</span>
+        </nav>
+        <span class="eyebrow">Personal Edit</span>
+        <h1>My Wishlist</h1>
+        <p class="page-hero-desc" id="wishlist-header-count">Saved footwear styles</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" id="wishlist-page-root"></div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="wish-sug-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Trending Icons</span>
+            <h2 class="section-heading" id="wish-sug-heading">Popular Right Now</h2>
+          </div>
+          <a href="shop.html?filter=bestseller" class="link-arrow">View Best Sellers &rarr;</a>
+        </div>
+        <div class="product-grid" id="wishlist-suggested-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script defer src="js/data/products.js"></script>
+  <script defer src="js/services/storage.js"></script>
+  <script defer src="js/services/cart.js"></script>
+  <script defer src="js/services/wishlist.js"></script>
+  <script defer src="js/services/search.js"></script>
+  <script defer src="js/components/notifications.js"></script>
+  <script defer src="js/components/header.js"></script>
+  <script defer src="js/components/footer.js"></script>
+  <script defer src="js/components/product-card.js"></script>
+  <script defer src="js/pages/wishlist.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

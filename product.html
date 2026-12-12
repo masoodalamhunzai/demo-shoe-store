@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | SOLEVERSE Footwear</title>
+  <meta name="description" content="Inspect detailed craftsmanship specifications, select your US shoe size and colorway, read customer reviews, and order SOLEVERSE footwear." />
+  <link rel="canonical" href="https://soleverse.example/product.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/icons/favicon.svg" />
+  <meta property="og:type" content="product" />
+  <meta property="og:title" content="SOLEVERSE Footwear Details" />
+  <meta property="og:url" content="https://soleverse.example/product.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-root"></div>
+
+  <main id="main-content" data-page="product">
+    <div id="pdp-root">
+      <div class="container section">
+        <div class="skeleton" style="height:520px;"></div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <section class="section section-alt" aria-labelledby="related-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Curated Pairings</span>
+            <h2 class="section-heading" id="related-heading">Related Footwear</h2>
+          </div>
+          <a href="shop.html" class="link-arrow">Explore All &rarr;</a>
+        </div>
+        <div class="product-grid" id="pdp-related-grid"></div>
+      </div>
+    </section>
+
+    <!-- Recently Viewed Products -->
+    <section class="section" id="pdp-recent-section" hidden aria-labelledby="recent-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Your Browsing History</span>
+          <h2 class="section-heading" id="recent-heading">Recently Viewed</h2>
+        </div>
+        <div class="product-grid" id="pdp-recent-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script defer src="js/data/products.js"></script>
+  <script defer src="js/services/storage.js"></script>
+  <script defer src="js/services/cart.js"></script>
+  <script defer src="js/services/wishlist.js"></script>
+  <script defer src="js/services/search.js"></script>
+  <script defer src="js/components/notifications.js"></script>
+  <script defer src="js/components/header.js"></script>
+  <script defer src="js/components/footer.js"></script>
+  <script defer src="js/components/product-card.js"></script>
+  <script defer src="js/pages/product.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

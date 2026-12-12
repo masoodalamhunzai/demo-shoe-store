@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Data Protection &amp; LocalStorage Transparency — SOLEVERSE</title>
+  <meta name="description" content="Read the SOLEVERSE Privacy Policy detailing how browser LocalStorage is used for your shopping cart, wishlist, and demo preferences." />
+  <link rel="canonical" href="https://soleverse.example/privacy-policy.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/icons/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SOLEVERSE Privacy Policy" />
+  <meta property="og:url" content="https://soleverse.example/privacy-policy.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-root"></div>
+
+  <main id="main-content" data-page="privacy-policy">
+    <section class="page-hero-banner">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Privacy Policy</span>
+        </nav>
+        <span class="eyebrow">Legal &amp; Trust</span>
+        <h1>Privacy Policy</h1>
+        <p class="page-hero-desc">Last Updated: December 2026</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-narrow">
+        <article class="prose-card">
+          <h2>1. Overview &amp; Client-Side Architecture</h2>
+          <p>SOLEVERSE respects your privacy. In this frontend eCommerce demonstration, all shopping state stays directly inside your own browser via <code>window.localStorage</code> and is never transmitted to external analytics trackers or third-party servers.</p>
+
+          <h2>2. Information Stored in Browser LocalStorage</h2>
+          <ul>
+            <li><strong>Shopping Cart &amp; Saved Items:</strong> Selected shoe IDs, sizes, colors, quantities, and applied promotional coupon codes.</li>
+            <li><strong>Wishlist &amp; Recently Viewed:</strong> Product identifiers saved so your favorite footwear persists across refreshes.</li>
+            <li><strong>Demo Order Receipts &amp; Preferences:</strong> Preferred sizing unit (US/EU/UK) and non-sensitive demo shipping receipt details.</li>
+          </ul>
+
+          <h2>3. Payment Security Policy</h2>
+          <p>We strictly never collect, process, or store real credit/debit card numbers, CVV security codes, or banking credentials in LocalStorage. In a production deployment, all payment processing is delegated to PCI-DSS Level 1 certified payment gateways with server-side verification.</p>
+
+          <h2>4. Clearing Your Data</h2>
+          <p>You may clear your cart, wishlist, and recent search history directly within the SOLEVERSE interface or by clearing site data in your browser settings at any time.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script defer src="js/data/products.js"></script>
+  <script defer src="js/services/storage.js"></script>
+  <script defer src="js/services/cart.js"></script>
+  <script defer src="js/services/wishlist.js"></script>
+  <script defer src="js/services/search.js"></script>
+  <script defer src="js/components/notifications.js"></script>
+  <script defer src="js/components/header.js"></script>
+  <script defer src="js/components/footer.js"></script>
+  <script defer src="js/components/product-card.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

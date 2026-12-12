@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Customer Concierge &amp; Fit Advice — SOLEVERSE</title>
+  <meta name="description" content="Connect with the SOLEVERSE Concierge team for personalized shoe sizing advice, order assistance, returns, or press inquiries." />
+  <link rel="canonical" href="https://soleverse.example/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/icons/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact SOLEVERSE Concierge" />
+  <meta property="og:description" content="Get personalized sizing help and order support from our footwear specialists." />
+  <meta property="og:url" content="https://soleverse.example/contact.html" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-root"></div>
+
+  <main id="main-content" data-page="contact">
+    <section class="page-hero-banner">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Contact Us</span>
+        </nav>
+        <span class="eyebrow">Client Concierge</span>
+        <h1>We’re Here for Every Step</h1>
+        <p class="page-hero-desc">
+          Have a question about sizing, leather care, or an order? Reach out to our footwear specialists below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="checkout-layout">
+          <div class="prose-card">
+            <h2>Send a Message</h2>
+            <form id="contact-support-form" style="display:grid;gap:var(--space-4);margin-top:var(--space-4);" novalidate>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="cnt-name">Full Name *</label>
+                  <input type="text" id="cnt-name" class="form-input" required placeholder="Alex Mercer" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cnt-email">Email Address *</label>
+                  <input type="email" id="cnt-email" class="form-input" required placeholder="alex@example.com" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cnt-subject">Topic / Order Reference *</label>
+                <input type="text" id="cnt-subject" class="form-input" required placeholder="Size recommendation for Milano Minimalist Low" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cnt-message">Message *</label>
+                <textarea id="cnt-message" class="form-textarea" required placeholder="Tell us how we can help..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="justify-self:start;">Send Inquiry</button>
+              <div id="contact-form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <aside class="order-summary-card">
+            <h2 style="font-size:var(--text-lg);margin-bottom:var(--space-4);">Flagship &amp; Direct Channels</h2>
+            <div style="display:grid;gap:var(--space-4);font-size:var(--text-sm);">
+              <div>
+                <strong style="display:block;">New York SoHo Studio</strong>
+                <span style="color:var(--color-muted-accessible);">480 Mercer Design District, Suite 4B<br/>New York, NY 10013</span>
+              </div>
+              <div>
+                <strong style="display:block;">Phone Concierge</strong>
+                <span style="color:var(--color-muted-accessible);">+1 (800) 555-0194<br/>Monday – Saturday: 9:00 AM – 7:00 PM EST</span>
+              </div>
+              <div>
+                <strong style="display:block;">Email Support</strong>
+                <span style="color:var(--color-muted-accessible);">concierge@soleverse.example<br/>Average response under 4 business hours</span>
+              </div>
+              <div style="padding-top:var(--space-3);border-top:1px solid var(--color-border);">
+                <a href="faq.html" class="btn btn-outline btn-sm btn-block">Browse Instant FAQs</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script defer src="js/data/products.js"></script>
+  <script defer src="js/services/storage.js"></script>
+  <script defer src="js/services/cart.js"></script>
+  <script defer src="js/services/wishlist.js"></script>
+  <script defer src="js/services/search.js"></script>
+  <script defer src="js/components/notifications.js"></script>
+  <script defer src="js/components/header.js"></script>
+  <script defer src="js/components/footer.js"></script>
+  <script defer src="js/components/product-card.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

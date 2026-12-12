@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="SOLEVERSE Footwear Placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F7F5"/>
+      <stop offset="100%" stop-color="#E9E8E2"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#383838"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgGrad)"/>
+  <circle cx="400" cy="400" r="250" fill="#EEEEEA" opacity="0.7"/>
+  <ellipse cx="405" cy="525" rx="220" ry="18" fill="#171717" opacity="0.08"/>
+  <!-- Minimalist Luxury Sneaker Silhouette -->
+  <g transform="translate(155, 275)">
+    <path d="M35,195 L455,195 C475,195 488,182 485,165 C480,138 450,124 410,115 L315,92 C282,84 252,55 232,28 C222,15 205,15 194,25 L158,58 C142,72 118,74 96,62 L68,46 C52,38 35,48 32,66 L16,158 C13,178 20,195 35,195 Z" fill="url(#accentGrad)"/>
+    <path d="M22,195 L465,195 C478,195 488,205 488,216 C488,228 478,236 462,236 L32,236 C18,236 10,226 10,214 C10,203 15,195 22,195 Z" fill="#FFFFFF" stroke="#D8D6CE" stroke-width="2"/>
+    <path d="M80,152 C155,152 240,132 340,158" fill="none" stroke="#C9A46A" stroke-width="5" stroke-linecap="round"/>
+    <line x1="238" y1="52" x2="262" y2="42" stroke="#C9A46A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="258" y1="70" x2="282" y2="60" stroke="#C9A46A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="278" y1="88" x2="302" y2="78" stroke="#C9A46A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="610" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="6" fill="#171717">SOLEVERSE</text>
+  <text x="400" y="640" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="500" letter-spacing="2" fill="#777777">STUDIO ARCHIVE EDITION</text>
+</svg>
